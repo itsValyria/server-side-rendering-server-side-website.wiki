@@ -4,9 +4,14 @@
 
 # 📅 06-03-2024 | Initial schets
 
+Ik heb een schets gemaakt voor de webpagina die ik deze opdracht ga bouwen.
+
 ![image](https://github.com/itsValyria/server-side-rendering-server-side-website/assets/76444716/94c3920b-3a8b-4324-93de-01f78fa7ae10)
 
 # 📅 06-03-2024 | Initial breakdown
 
-![image](https://github.com/itsValyria/server-side-rendering-server-side-website/assets/76444716/b52d1be8-c9cf-4a9b-b49a-1e934bcb5be7)
+Vandaag heb ik een breakdown schets gemaakt waarin aangegeven wordt welke data statisch en dynamisch is, en welke delen van de webpagina in partials verdeeld kunnen worden.
+
+![image](https://github.com/itsValyria/server-side-rendering-server-side-website/assets/76444716/e1754c77-dd47-490e-a75e-00b390180c50)
+
 
