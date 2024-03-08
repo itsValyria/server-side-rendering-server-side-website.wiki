@@ -2,6 +2,12 @@
 
 ![image](https://github.com/itsValyria/server-side-rendering-server-side-website/assets/76444716/845a76ef-2f32-4c3b-8c41-8f4bd35037b7)
 
+# 📅 04-03-2024 | Sitemap/UML Diagram
+
+Dit is het UML diagram die ik gemaakt heb voor de pagina's die ik deze opdracht ga bouwen.
+
+![IMG_44AAA1953245-1](https://github.com/itsValyria/server-side-rendering-server-side-website/assets/76444716/4b2d5051-036e-465e-b8b9-6399144449e7)
+
 # 📅 06-03-2024 | Initial schets
 
 Ik heb een schets gemaakt voor de webpagina die ik deze opdracht ga bouwen.
