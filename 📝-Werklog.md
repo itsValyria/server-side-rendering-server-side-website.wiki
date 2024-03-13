@@ -89,3 +89,13 @@ Dit is het eindresultaat geworden:
 Vandaag heb ik de index responsive gemaakt, ik ben niet super tevreden met het resultaat en daarom wil ik de volgende sprint ook met een ander design komen.
 
 <img width="600" alt="Screenshot 2024-03-13 at 10 24 34" src="https://github.com/itsValyria/server-side-rendering-server-side-website/assets/76444716/f775fe0b-e683-45b8-a756-0f255361f019">
+
+# 📅 13-03-2024 | Render.com
+
+Vandaag heb ik mijn website live gezet met behulp van [render.com](https://render.com). 
+
+De site is nu te bekijken via [deze](https://server-side-rendering-server-side-website.onrender.com/) link! :)
+
+<img width="1062" alt="image" src="https://github.com/itsValyria/server-side-rendering-server-side-website/assets/76444716/790077df-c0f2-463d-bc4d-75564c25b4ec">
+
+# 📅 14-03-2024 | Sprint Review
