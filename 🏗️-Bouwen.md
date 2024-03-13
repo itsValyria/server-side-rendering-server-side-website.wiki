@@ -61,4 +61,3 @@ Dit is het eindresultaat geworden:
 Vandaag heb ik de index responsive gemaakt, ik ben niet super tevreden met het resultaat en daarom wil ik de volgende sprint ook met een ander design komen.
 
 <img width="600" alt="Screenshot 2024-03-13 at 10 24 34" src="https://github.com/itsValyria/server-side-rendering-server-side-website/assets/76444716/f775fe0b-e683-45b8-a756-0f255361f019">
-
