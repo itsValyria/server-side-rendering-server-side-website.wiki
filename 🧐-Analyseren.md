@@ -20,13 +20,19 @@ Deze pagina is gebaseerd op de volgende **user story**: <br>
 ```Als buurtbewoner van Amsterdam West wil ik meer informatie over een initiatief kunnen bekijken, zodat ik kan zien of ik mij bij het initiatief wil aansluiten.```
 
 ### 3. Landing page
-Deze pagina heb ik deze opdracht voor het eerst gemaakt, gebaseerd op de volgende **user story**: <br>
+Deze pagina heb ik één keer gemaakt, namelijk bij [fix-the-flow-interactive-website](https://github.com/itsValyria/fix-the-flow-interactive-website).
+
+Deze pagina is gebaseerd op de volgende **user story**: <br>
 ```Als stichting of bewoner wil ik in een opslag beknopt zien wat de Buurtcampus is en wat ze doen.```
 
 ### 4. Contact page
-Deze pagina heb ik deze opdracht voor het eerst gemaakt, gebaseerd op de volgende **user story**: <br>
+Deze pagina heb ik één keer gemaakt, namelijk bij [fix-the-flow-interactive-website](https://github.com/itsValyria/fix-the-flow-interactive-website).
+
+Deze pagina is gebaseerd op de volgende **user story**: <br>
 ```Als stichting of bewoner kan ik een initiatief aanmelden via een contactformulier op de website.```
 
 ### 5. Over ons page
-Deze pagina heb ik deze opdracht voor het eerst gemaakt, gebaseerd op de volgende **user story**: <br>
+Deze pagina heb ik één keer gemaakt, namelijk bij [fix-the-flow-interactive-website](https://github.com/itsValyria/fix-the-flow-interactive-website).
+
+Deze pagina is gebaseerd op de volgende **user story**: <br>
 ```Als stichting of bewoner wil ik meer informatie kunnen lezen over wat de Buurtcampus is, en wat ze doen.```
