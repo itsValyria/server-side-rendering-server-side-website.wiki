@@ -1,5 +1,4 @@
 Welkom op mijn opdracht server-side-rendering-server-side-website! Hieronder zie je een vette poster visual, en rechts kun je navigeren over deze wiki!
-
 ![Untitled_Artwork 3](https://github.com/itsValyria/server-side-rendering-server-side-website/assets/76444716/1a26b5d0-e31c-4a60-ade5-41434105b855)
 
 
