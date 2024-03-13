@@ -52,13 +52,13 @@ Vandaag heb ik de overzicht en service pagina responsive gemaakt voor tablet en 
 
 Dit is het eindresultaat geworden:
 
-<img width="1822" alt="image" src="https://github.com/itsValyria/server-side-rendering-server-side-website/assets/76444716/cd146500-7b94-4574-a285-e11f21b440cc">
+<img width="600" alt="image" src="https://github.com/itsValyria/server-side-rendering-server-side-website/assets/76444716/cd146500-7b94-4574-a285-e11f21b440cc">
 
-<img width="1822" alt="image" src="https://github.com/itsValyria/server-side-rendering-server-side-website/assets/76444716/80f6ed07-55b3-467c-9dec-46abd08bebcd">
+<img width="600" alt="image" src="https://github.com/itsValyria/server-side-rendering-server-side-website/assets/76444716/80f6ed07-55b3-467c-9dec-46abd08bebcd">
 
 # 📅 13-03-2024 | Responsiveness Index
 
 Vandaag heb ik de index responsive gemaakt, ik ben niet super tevreden met het resultaat en daarom wil ik de volgende sprint ook met een ander design komen.
 
-<img width="1822" alt="Screenshot 2024-03-13 at 10 24 34" src="https://github.com/itsValyria/server-side-rendering-server-side-website/assets/76444716/f775fe0b-e683-45b8-a756-0f255361f019">
+<img width="600" alt="Screenshot 2024-03-13 at 10 24 34" src="https://github.com/itsValyria/server-side-rendering-server-side-website/assets/76444716/f775fe0b-e683-45b8-a756-0f255361f019">
 
