@@ -1,3 +1,7 @@
+# 📅 04-03-2024 | Initial mindmap/design
+
+![image](https://github.com/itsValyria/server-side-rendering-server-side-website/assets/76444716/845a76ef-2f32-4c3b-8c41-8f4bd35037b7)
+
 # 📅 04-03-2024 | Briefing/Debriefing
 
 Ik heb een debriefing geschreven naar aanleiding van deze opdracht. Omdat ik de vorige keer ook de Hallen als opdrachtgever had, weet ik gelukkig al heel wat over het project.
